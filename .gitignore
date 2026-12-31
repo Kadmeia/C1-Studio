@@ -1,0 +1,15 @@
+target/
+cache/
+dist/
+verify.*/
+*.log
+*.o
+*.wav
+*.raw
+.DS_Store
+stage/Applications/*/Contents/Frameworks/
+stage/Applications/*/Contents/MacOS/
+stage/Applications/*/Contents/_CodeSignature/
+Studio.iconset/
+publish/
+stage/Library/Audio/

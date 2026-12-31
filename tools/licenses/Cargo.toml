@@ -1,0 +1,9 @@
+[package]
+name = "c1-notices"
+version = "1.0.0"
+edition = "2021"
+[[bin]]
+name = "c1-notices"
+path = "main.rs"
+[dependencies]
+serde_json="=1.0.157"

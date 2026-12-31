@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>C1Microphone</string>
+<key>CFBundleIdentifier</key><string>io.github.Kadmeia.C1Studio.HAL</string>
+<key>CFBundlePackageType</key><string>BNDL</string>
+<key>CFBundleName</key><string>C1 Studio</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>CFPlugInDynamicRegistration</key><string>NO</string>
+<key>CFPlugInFactories</key><dict>
+<key>5F0DC286-C8E0-4FCD-B0B9-EA4DB5686469</key><string>C1Factory</string></dict>
+<key>CFPlugInTypes</key><dict>
+<key>443ABAB8-E7B3-491A-B985-BEB9187030DB</key><array><string>5F0DC286-C8E0-4FCD-B0B9-EA4DB5686469</string></array></dict>
+</dict></plist>

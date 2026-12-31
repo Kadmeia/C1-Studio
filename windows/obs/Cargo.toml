@@ -1,0 +1,10 @@
+[package]
+name = "c1-obs"
+version = "1.0.0"
+edition = "2021"
+[lib]
+crate-type = ["cdylib"]
+[features]
+lab=[]
+[dependencies]
+windows = { version = "=0.62.2", features = ["Win32_Media_Audio","Win32_System_Com","Win32_System_Threading","Win32_System_Memory","Win32_System_SystemInformation","Win32_Security","Win32_System_Com_StructuredStorage","Win32_System_Variant"] }

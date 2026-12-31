@@ -1,0 +1,12 @@
+[package]
+name="c1-mac"
+version="1.0.0"
+edition="2021"
+[dependencies]
+voice={path="..", default-features=false}
+objc="0.2.7"
+cocoa-foundation="0.1.2"
+block="0.1.6"
+crossbeam-channel="0.5.17"
+[profile.release]
+strip="symbols"

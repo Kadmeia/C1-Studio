@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<installer-gui-script minSpecVersion="2">
+<title>C1 Studio 1.0</title>
+<domains enable_anywhere="false" enable_currentUserHome="false" enable_localSystem="true"/>
+<options customize="never" require-scripts="false" hostArchitectures="x86_64,arm64"/>
+<volume-check><allowed-os-versions><os-version min="13.0"/></allowed-os-versions></volume-check>
+<choices-outline><line choice="studio"/></choices-outline>
+<choice id="studio" title="C1 Studio и виртуальный микрофон" visible="false" start_selected="true">
+<pkg-ref id="io.github.Kadmeia.C1Studio.pkg"/>
+</choice>
+<pkg-ref id="io.github.Kadmeia.C1Studio.pkg" version="1.0" onConclusion="RequireRestart">#Studio.pkg</pkg-ref>
+</installer-gui-script>
